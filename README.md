@@ -1,5 +1,7 @@
 # Hi, I’m Nikolaos Antonopoulos
 
+![Solar panels, wind turbines, and battery energy storage](renewable-energy-banner.png)
+
 I’m an Electrical and Computer Engineering student at the University of the Peloponnese. I’m interested in renewable energy, battery storage, and smart grids.
 
 ## Projects
